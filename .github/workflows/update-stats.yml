@@ -1,0 +1,43 @@
+name: Refresh GitHub Signal
+
+on:
+  schedule:
+    # Daily at 04:17 UTC. GitHub schedules can be delayed during peak periods.
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    # Run once when the updater itself is added or changed.
+    paths:
+      - "scripts/update_stats.py"
+      - ".github/workflows/update-stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-auto-assets
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Render dashboard from public GitHub data
+        env:
+          GH_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_stats.py
+
+      - name: Commit refreshed assets
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "chore: refresh GitHub signal [skip ci]"
+          file_pattern: "assets/github-signal.svg data/github_snapshot.json"

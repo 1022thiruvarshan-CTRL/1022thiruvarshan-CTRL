@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" fill="none" role="img" aria-labelledby="vault-title vault-desc">
+  <title id="vault-title">Project archive awaiting its first featured build</title>
+  <desc id="vault-desc">A dark placeholder panel with a wireframe cube. No featured projects are currently listed.</desc>
+  <defs>
+    <linearGradient id="vaultBg" x1="0" y1="0" x2="1440" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#090911"/>
+      <stop offset="1" stop-color="#080B12"/>
+    </linearGradient>
+    <linearGradient id="vaultBorder" x1="40" y1="0" x2="1380" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity=".45"/>
+      <stop offset=".55" stop-color="#3B3B4F" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity=".35"/>
+    </linearGradient>
+    <radialGradient id="vaultGlow" cx="0" cy="0" r="1" gradientTransform="translate(1090 110) rotate(140) scale(540 390)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="vaultDots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.3" cy="1.3" r="1.3" fill="#8B5CF6" fill-opacity=".12"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="360" rx="24" fill="url(#vaultBg)"/>
+  <rect width="1440" height="360" rx="24" fill="url(#vaultDots)" opacity=".7"/>
+  <rect width="1440" height="360" rx="24" fill="url(#vaultGlow)"/>
+  <rect x=".75" y=".75" width="1438.5" height="358.5" rx="23.25" stroke="url(#vaultBorder)" stroke-width="1.5"/>
+
+  <g class="mono" font-size="12" letter-spacing="3">
+    <text x="56" y="56" fill="#A78BFA">PROJECT ARCHIVE</text>
+    <text x="1384" y="56" text-anchor="end" fill="#687084">STATUS / INITIALIZING</text>
+    <path d="M56 74h82" stroke="#8B5CF6" stroke-opacity=".55"/>
+  </g>
+
+  <text x="56" y="174" class="sans" font-size="48" font-weight="700" fill="#F3F0FF">The first build is close.</text>
+  <text x="56" y="220" class="sans" font-size="20" fill="#8C94A7">No featured projects are listed yet. New game, 3D, and interactive</text>
+  <text x="56" y="252" class="sans" font-size="20" fill="#8C94A7">experiments will take their place here as they go live.</text>
+
+  <g class="mono" font-size="12" letter-spacing="2.2">
+    <text x="56" y="310" fill="#70778A">GITHUB.COM/1022THIRUVARSHAN-CTRL</text>
+    <text x="1348" y="310" text-anchor="end" fill="#B9A8FF">OPEN REPOSITORY INDEX</text>
+    <path d="M1360 306h18" stroke="#60A5FA" stroke-opacity=".8"/>
+    <path d="m1373 301.5 5 4.5-5 4.5" stroke="#60A5FA" stroke-opacity=".8"/>
+  </g>
+
+  <g transform="translate(1058 106)">
+    <path d="M168 0 246 44v100l-78 44-78-44V44L168 0Z" stroke="#8B5CF6" stroke-opacity=".28" stroke-width="1.2"/>
+    <path d="M168 0v188M90 44l78 44 78-44M90 144l78-56 78 56" stroke="#8B5CF6" stroke-opacity=".2"/>
+    <path d="m90 44 78 44v100M246 44l-78 44v100" stroke="#60A5FA" stroke-opacity=".16"/>
+    <path d="M120 174h96" stroke="#8B5CF6" stroke-opacity=".12"/>
+    <circle cx="168" cy="88" r="3.2" fill="#C4B5FD" fill-opacity=".9"/>
+    <circle cx="168" cy="88" r="12" stroke="#8B5CF6" stroke-opacity=".42"/>
+    <path d="M34 94h-18M300 94h18" stroke="#A78BFA" stroke-opacity=".23"/>
+    <path d="M43 85v18M291 85v18" stroke="#60A5FA" stroke-opacity=".2"/>
+  </g>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="330" viewBox="0 0 1440 330" fill="none" role="img" aria-labelledby="snake-title snake-desc">
+  <title id="snake-title">Contribution snake placeholder</title>
+  <desc id="snake-desc">A dark placeholder for the generated contribution snake. GitHub Actions replaces this file with a live animated snake after the first workflow run.</desc>
+  <defs>
+    <linearGradient id="snakeBg" x1="0" y1="0" x2="1440" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08080E"/>
+      <stop offset="1" stop-color="#090C13"/>
+    </linearGradient>
+    <linearGradient id="snakeLine" x1="260" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity=".1"/>
+      <stop offset=".35" stop-color="#A78BFA"/>
+      <stop offset=".7" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity=".05"/>
+    </linearGradient>
+    <radialGradient id="snakeGlow" cx="0" cy="0" r="1" gradientTransform="translate(740 176) rotate(90) scale(210 520)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="snakeCells" width="22" height="22" patternUnits="userSpaceOnUse">
+      <rect x="3" y="3" width="16" height="16" rx="3" fill="#1A1A24"/>
+    </pattern>
+    <filter id="lineGlow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .runner { animation: dash 9s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -920; } }
+      @media (prefers-reduced-motion: reduce) { .runner { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1440" height="330" rx="24" fill="url(#snakeBg)"/>
+  <rect width="1440" height="330" rx="24" fill="url(#snakeGlow)"/>
+  <rect x=".75" y=".75" width="1438.5" height="328.5" rx="23.25" stroke="#A78BFA" stroke-opacity=".16" stroke-width="1.5"/>
+
+  <g class="mono" font-size="12" letter-spacing="3">
+    <text x="56" y="54" fill="#A78BFA">CONTRIBUTION TRAIL</text>
+    <text x="1384" y="54" text-anchor="end" fill="#687084">AUTO-GENERATED / GITHUB ACTIONS</text>
+    <path d="M56 72h100" stroke="#8B5CF6" stroke-opacity=".5"/>
+  </g>
+
+  <g opacity=".34">
+    <rect x="270" y="108" width="900" height="112" fill="url(#snakeCells)"/>
+  </g>
+
+  <path d="M252 188c94 0 94-56 188-56s94 56 188 56 94-56 188-56 94 56 188 56 94-56 188-56" stroke="url(#snakeLine)" stroke-width="3.5" stroke-linecap="round" opacity=".46" filter="url(#lineGlow)"/>
+  <path class="runner" d="M252 188c94 0 94-56 188-56s94 56 188 56 94-56 188-56 94 56 188 56 94-56 188-56" stroke="url(#snakeLine)" stroke-width="2.25" stroke-linecap="round" stroke-dasharray="44 78"/>
+
+  <circle cx="440" cy="144" r="4" fill="#C4B5FD"/>
+  <circle cx="440" cy="144" r="12" stroke="#8B5CF6" stroke-opacity=".42"/>
+  <path d="M56 264h1328" stroke="#30303D" stroke-opacity=".55"/>
+
+  <text x="56" y="296" class="sans" font-size="17" fill="#A7ADBD">Waiting for the contribution map to initialize.</text>
+  <text x="1384" y="296" text-anchor="end" class="mono" font-size="10" letter-spacing="2" fill="#6D7485">FIRST WORKFLOW RUN REPLACES THIS PANEL</text>
+</svg>

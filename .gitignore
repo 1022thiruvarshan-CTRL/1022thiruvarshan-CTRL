@@ -1,0 +1,10 @@
+# Python cache created by local syntax checks / runs
+__pycache__/
+*.py[cod]
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Keep local-only preview experiments out of the profile repository
+preview-*.html
