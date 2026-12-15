@@ -35,7 +35,7 @@ README.md                          the profile README
 SETUP.md                           this guide
 .gitignore                         keeps local cache files out of the repo
 assets/
-  banner.svg                       custom cinematic hero
+  banner.jpg                       custom graffiti hero
   divider.svg                      section divider
   github-signal.svg                generated stats dashboard (committed)
   project-vault.svg                featured-projects empty state
@@ -122,7 +122,7 @@ to create a personal access token and you do **not** need to add a secret.
 
 Upload the **contents** of this package to the root of the repository. Keep the
 folder structure exactly as delivered — the README uses relative paths such as
-`assets/banner.svg`, and GitHub paths are case-sensitive.
+`assets/banner.jpg`, and GitHub paths are case-sensitive.
 
 ### Option A — GitHub website (no tools)
 
@@ -221,17 +221,14 @@ also run from the default branch only.
 
 ### Banner and display name
 
-The large wordmark is in `assets/banner.svg`. Search for `>THIRU<` and edit the
-text, plus the `<title>` and `<desc>` near the top of the file. Also update:
+The banner artwork lives in `assets/banner.jpg` (1920 × 1080 JPEG). To change
+it, replace that file with a new image of the same name, or point the banner
+`<img>` in `README.md` at the new asset. Also update:
 
 - the greeting in `README.md` (`Hey, I’m Thiru ✦`);
 - the banner `alt` text in `README.md`;
 - `DISPLAY_NAME` in `scripts/update_stats.py` (metadata only);
 - the page title/metadata if you create a fork with a different name.
-
-If you use a longer name, reduce the `font-size` or `letter-spacing` on the
-wordmark so it does not collide with the wireframe sphere. Short initials or a
-handle work best in this composition.
 
 ### Tagline, roles, and typing animation
 
@@ -433,7 +430,7 @@ a real project and run **Refresh GitHub Signal** again.
 
 ### Images are broken on the profile but work locally
 
-- Keep the exact folder structure: `assets/banner.svg`, `assets/stack/...`, etc.
+- Keep the exact folder structure: `assets/banner.jpg`, `assets/stack/...`, etc.
 - GitHub paths are case-sensitive even if Windows is not.
 - Do not rename `assets/` or move the README into a subfolder.
 - Absolute `raw.githubusercontent.com` URLs are not needed; relative paths are

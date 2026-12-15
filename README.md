@@ -8,7 +8,7 @@
   Setup:    /SETUP.md
   ───────────────────────────────────────────────────────────────────────────
   QUICK EDITS
-  • Name / banner ........ assets/banner.svg + the greeting below
+  • Name / banner ........ assets/banner.jpg + the greeting below
   • Typing roles ......... the `lines=` parameter in the typing image URL
   • About ................ the "01 / About" section
   • Stack ................ the icon rows in "02 / Toolbox"
@@ -22,7 +22,7 @@
 -->
 
 <div align="center">
-  <img src="assets/banner.svg" alt="THIRU — game development, 3D, and interactive experiences" width="100%">
+  <img src="assets/banner.jpg" alt="THIRU — purple and white graffiti banner" width="100%">
 </div>
 
 <p align="center">
