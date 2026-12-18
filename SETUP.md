@@ -36,6 +36,7 @@ SETUP.md                           this guide
 .gitignore                         keeps local cache files out of the repo
 assets/
   banner.jpg                       custom graffiti hero
+  bio.svg                          custom bio card (text + animated emoji)
   divider.svg                      section divider
   github-signal.svg                generated stats dashboard (committed)
   project-vault.svg                featured-projects empty state
@@ -243,6 +244,14 @@ it, replace that file with a new image of the same name, or point the banner
 - Remove `&amp;repeat=true` if you want the animation to run once. Keep the
   roles factual.
 
+### Bio card
+
+`assets/bio.svg` is a self-contained card (1120 × 863) with the pixel emoji on
+the left and the bio text on the right. The text lives in the `<text>` and
+`<tspan>` elements inside the SVG; the emoji is embedded as eight PNG frames
+cycled with SVG animation. Edit the text there (or replace the file with a new
+card) and keep the `alt` text in `README.md` in sync.
+
 ### Technology stack (optional)
 
 The live README no longer includes the `02 / Toolbox` section. The icon files
@@ -265,7 +274,7 @@ imply endorsement.
 The empty state is intentional. When a real public project exists:
 
 1. Copy the commented project-card template at the end of section
-   `03 / Featured Projects` in `README.md`.
+   `04 / Featured Projects` in `README.md`.
 2. Replace every bracketed placeholder.
 3. List only the technology icons that the project actually uses.
 4. Link only to the real repository.
@@ -277,14 +286,14 @@ claims that are not visible in the repository.
 
 ### Social and contact links
 
-The commented block near `05 / Connect` contains examples. Uncomment only the
+The commented block near `06 / Connect` contains examples. Uncomment only the
 accounts that genuinely exist. Use `mailto:` only if you are comfortable
 publishing that address. The live README currently lists GitHub only because no
 other public accounts were provided or verified.
 
 ### Section order
 
-The README is numbered `01` through `05`. If you reorder sections, renumber the
+The README is numbered `01` through `06`. If you reorder sections, renumber the
 headings too, and keep the divider placement consistent.
 
 ---
@@ -420,7 +429,7 @@ a real project and run **Refresh GitHub Signal** again.
 
 ### Images are broken on the profile but work locally
 
-- Keep the exact folder structure: `assets/banner.jpg`, `assets/stack/...`, etc.
+- Keep the exact folder structure: `assets/banner.jpg`, `assets/bio.svg`, `assets/stack/...`, etc.
 - GitHub paths are case-sensitive even if Windows is not.
 - Do not rename `assets/` or move the README into a subfolder.
 - Absolute `raw.githubusercontent.com` URLs are not needed; relative paths are

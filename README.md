@@ -9,6 +9,7 @@
   ───────────────────────────────────────────────────────────────────────────
   QUICK EDITS
   • Name / banner ........ assets/banner.jpg + the greeting below
+  • Bio card ............. assets/bio.svg (text and animated emoji inside)
   • Typing roles ......... the `lines=` parameter in the typing image URL
   • Projects ............. replace the vault once real repositories exist
   • Social links ......... uncomment only accounts that genuinely exist
@@ -45,7 +46,13 @@
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 01 / GitHub Signal
+## 01 / Bio
+
+<div align="center">
+  <img src="assets/bio.svg" alt="Bio — PLAYER BY PASSION. CREATOR BY OBSESSION. DEVELOPER BY MIND. GAMER BY SOUL. CREATOR BY NATURE." width="100%">
+</div>
+
+## 02 / GitHub Signal
 
 Real public GitHub data, rendered as a self-hosted dashboard. The card keeps its last verified snapshot if an external data source is unavailable, and the included GitHub Action refreshes it daily.
 
@@ -55,7 +62,7 @@ Real public GitHub data, rendered as a self-hosted dashboard. The card keeps its
 
 <sub>Source: public GitHub profile data. The dashboard updates via <a href="https://github.com/1022thiruvarshan-CTRL/1022thiruvarshan-CTRL/blob/main/.github/workflows/update-stats.yml">GitHub Actions</a> — no third-party statistics image has to load for the card to render.</sub>
 
-## 02 / Contribution Trail
+## 03 / Contribution Trail
 
 <div align="center">
   <img src="assets/ship-trail .svg" alt="Animated contribution snake generated from Thiru's public GitHub contribution graph" width="100%">
@@ -65,7 +72,7 @@ Real public GitHub data, rendered as a self-hosted dashboard. The card keeps its
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 03 / Featured Projects
+## 04 / Featured Projects
 
 <a href="https://github.com/1022thiruvarshan-CTRL?tab=repositories">
   <img src="assets/project-vault.svg" alt="Project archive awaiting its first featured build — open the repository index" width="100%">
@@ -91,7 +98,7 @@ No featured projects have been published yet. This space will fill with real gam
   &nbsp;·&nbsp; [Repository →](https://github.com/1022thiruvarshan-CTRL/REPOSITORY)
 -->
 
-## 04 / Currently Exploring
+## 05 / Currently Exploring
 
 The areas below are directions I’m curious about and actively learning toward — **interests, not claims of expertise**. The list will evolve as I build.
 
@@ -101,7 +108,7 @@ The areas below are directions I’m curious about and actively learning toward 
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 05 / Connect
+## 06 / Connect
 
 GitHub is currently the only verified public home for my work and progress. If you’re interested in games, 3D, or creative development, you’re in the right place.
 
