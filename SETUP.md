@@ -249,33 +249,29 @@ Edit the four paragraphs under `01 / About`. The blockquote is the lead
 statement; the chips use `<kbd>`. Do not add education, employers, awards, or
 experience unless they are real and public.
 
-### Technology stack
+### Technology stack (optional)
 
-Each row is a set of `<img>` tags with a caption. To add a tool:
+The live README no longer includes the `02 / Toolbox` section. The icon files
+remain in `assets/stack/` if you want to add a tool row back. Each row is a set
+of `<img>` tags with a caption, for example:
 
 ```html
 <img src="assets/stack/tool-name.svg" width="44" height="44" alt="Tool name" title="Tool name">&nbsp;
 ```
 
-Then add the tool name to the caption below the row. Keep:
-- `width="44" height="44"` for visual consistency;
-- a meaningful `alt` and `title`;
-- the icon file in `assets/stack/`.
-
-Icons can be downloaded from [Skill Icons](https://skillicons.dev/) or
-[Iconify](https://iconify.design/). See `assets/stack/SOURCES.md` for the
-sources used here. Product names and logos are trademarks of their owners; the
-icons identify the tools and do not imply endorsement.
-
-GitHub Desktop shares the GitHub mark in this layout. The caption
-`GITHUB / GITHUB DESKTOP` names both tools explicitly.
+Keep `width="44" height="44"`, a meaningful `alt` and `title`, and the icon file
+in `assets/stack/`. Icons can be downloaded from
+[Skill Icons](https://skillicons.dev/) or [Iconify](https://iconify.design/).
+See `assets/stack/SOURCES.md` for the sources used here. Product names and
+logos are trademarks of their owners; the icons identify the tools and do not
+imply endorsement.
 
 ### Featured projects
 
 The empty state is intentional. When a real public project exists:
 
 1. Copy the commented project-card template at the end of section
-   `05 / Featured Projects` in `README.md`.
+   `04 / Featured Projects` in `README.md`.
 2. Replace every bracketed placeholder.
 3. List only the technology icons that the project actually uses.
 4. Link only to the real repository.
@@ -287,14 +283,14 @@ claims that are not visible in the repository.
 
 ### Social and contact links
 
-The commented block near `07 / Connect` contains examples. Uncomment only the
+The commented block near `06 / Connect` contains examples. Uncomment only the
 accounts that genuinely exist. Use `mailto:` only if you are comfortable
 publishing that address. The live README currently lists GitHub only because no
 other public accounts were provided or verified.
 
 ### Section order
 
-The README is numbered `01` through `07`. If you reorder sections, renumber the
+The README is numbered `01` through `06`. If you reorder sections, renumber the
 headings too, and keep the divider placement consistent.
 
 ---
