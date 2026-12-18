@@ -10,7 +10,6 @@
   QUICK EDITS
   • Name / banner ........ assets/banner.jpg + the greeting below
   • Typing roles ......... the `lines=` parameter in the typing image URL
-  • About ................ the "01 / About" section
   • Projects ............. replace the vault once real repositories exist
   • Social links ......... uncomment only accounts that genuinely exist
   ───────────────────────────────────────────────────────────────────────────
@@ -46,29 +45,7 @@
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 01 / About
-
-> **A developer in progress, with a preference for building.**
->
-> I’m Thiru — drawn to the place where systems become experiences. I enjoy understanding how things work, shaping worlds in 3D, and turning small ideas into interactions that feel alive.
-
-My interests sit across **game development and interactive experiences, programming and scripting, 3D modelling and animation, and game environment design**. I’m equally curious about the creative software around those disciplines — the tools that help an idea move from a sketch to something playable.
-
-Right now, I’m learning by experimenting: studying how games are assembled, exploring different parts of the production pipeline, and documenting the process here. This GitHub is my working notebook — a place for prototypes, 3D studies, technical tests, and the occasional happy accident.
-
-<p>
-  <kbd>GAME DEVELOPMENT</kbd>&nbsp;
-  <kbd>PROGRAMMING</kbd>&nbsp;
-  <kbd>3D MODELLING</kbd>&nbsp;
-  <kbd>ANIMATION</kbd>&nbsp;
-  <kbd>ENVIRONMENT DESIGN</kbd>&nbsp;
-  <kbd>GAME UI / UX</kbd>&nbsp;
-  <kbd>CREATIVE SOFTWARE</kbd>
-</p>
-
-<img src="assets/divider.svg" alt="" width="100%">
-
-## 02 / GitHub Signal
+## 01 / GitHub Signal
 
 Real public GitHub data, rendered as a self-hosted dashboard. The card keeps its last verified snapshot if an external data source is unavailable, and the included GitHub Action refreshes it daily.
 
@@ -78,7 +55,7 @@ Real public GitHub data, rendered as a self-hosted dashboard. The card keeps its
 
 <sub>Source: public GitHub profile data. The dashboard updates via <a href="https://github.com/1022thiruvarshan-CTRL/1022thiruvarshan-CTRL/blob/main/.github/workflows/update-stats.yml">GitHub Actions</a> — no third-party statistics image has to load for the card to render.</sub>
 
-## 03 / Contribution Trail
+## 02 / Contribution Trail
 
 <div align="center">
   <img src="assets/ship-trail .svg" alt="Animated contribution snake generated from Thiru's public GitHub contribution graph" width="100%">
@@ -88,7 +65,7 @@ Real public GitHub data, rendered as a self-hosted dashboard. The card keeps its
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 04 / Featured Projects
+## 03 / Featured Projects
 
 <a href="https://github.com/1022thiruvarshan-CTRL?tab=repositories">
   <img src="assets/project-vault.svg" alt="Project archive awaiting its first featured build — open the repository index" width="100%">
@@ -114,7 +91,7 @@ No featured projects have been published yet. This space will fill with real gam
   &nbsp;·&nbsp; [Repository →](https://github.com/1022thiruvarshan-CTRL/REPOSITORY)
 -->
 
-## 05 / Currently Exploring
+## 04 / Currently Exploring
 
 The areas below are directions I’m curious about and actively learning toward — **interests, not claims of expertise**. The list will evolve as I build.
 
@@ -124,7 +101,7 @@ The areas below are directions I’m curious about and actively learning toward 
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 06 / Connect
+## 05 / Connect
 
 GitHub is currently the only verified public home for my work and progress. If you’re interested in games, 3D, or creative development, you’re in the right place.
 

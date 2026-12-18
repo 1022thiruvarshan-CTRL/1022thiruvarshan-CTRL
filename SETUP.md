@@ -243,12 +243,6 @@ it, replace that file with a new image of the same name, or point the banner
 - Remove `&amp;repeat=true` if you want the animation to run once. Keep the
   roles factual.
 
-### About
-
-Edit the four paragraphs under `01 / About`. The blockquote is the lead
-statement; the chips use `<kbd>`. Do not add education, employers, awards, or
-experience unless they are real and public.
-
 ### Technology stack (optional)
 
 The live README no longer includes the `02 / Toolbox` section. The icon files
@@ -271,7 +265,7 @@ imply endorsement.
 The empty state is intentional. When a real public project exists:
 
 1. Copy the commented project-card template at the end of section
-   `04 / Featured Projects` in `README.md`.
+   `03 / Featured Projects` in `README.md`.
 2. Replace every bracketed placeholder.
 3. List only the technology icons that the project actually uses.
 4. Link only to the real repository.
@@ -283,14 +277,14 @@ claims that are not visible in the repository.
 
 ### Social and contact links
 
-The commented block near `06 / Connect` contains examples. Uncomment only the
+The commented block near `05 / Connect` contains examples. Uncomment only the
 accounts that genuinely exist. Use `mailto:` only if you are comfortable
 publishing that address. The live README currently lists GitHub only because no
 other public accounts were provided or verified.
 
 ### Section order
 
-The README is numbered `01` through `06`. If you reorder sections, renumber the
+The README is numbered `01` through `05`. If you reorder sections, renumber the
 headings too, and keep the divider placement consistent.
 
 ---
