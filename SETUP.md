@@ -248,14 +248,14 @@ it, replace that file with a new image of the same name, or point the banner
 
 `assets/bio.svg` is a self-contained 1120 × 754 card themed like the reference
 profile section: flat GitHub-dark background (`#0D1117`, so it blends into
-GitHub's dark theme), centered heading, bio text on the right and two animated
-stickers on the left. The Hollow Knight GIF is embedded as 25 PNG frames
-(40 ms each, 1 s loop) at the top-left; the pixel emoji GIF is embedded as
-8 outlined PNG frames (140 ms each, 1.12 s loop) at the bottom-left. Both play
-with SVG (SMIL) animation and fall back to frame 0 when animation is not
-supported. The text lives in the `<text>` and `<tspan>` elements inside the
-SVG. Edit the text there (or replace the file with a new card) and keep the
-`alt` text in `README.md` in sync.
+GitHub's dark theme), centered heading and bio text on the right. Two animated
+stickers bookend it diagonally: the Hollow Knight GIF at the top-left (25 PNG
+frames, 40 ms each, 1 s loop) and the pixel emoji GIF at the bottom-right
+(8 outlined PNG frames, 140 ms each, 1.12 s loop). Both play with SVG (SMIL)
+animation and fall back to frame 0 when animation is not supported. The text
+lives in the `<text>` and `<tspan>` elements inside the SVG. Edit the text there
+(or replace the file with a new card) and keep the `alt` text in `README.md` in
+sync.
 
 ### Technology stack (optional)
 
