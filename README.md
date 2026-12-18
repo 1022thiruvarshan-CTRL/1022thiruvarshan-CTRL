@@ -9,7 +9,7 @@
   ───────────────────────────────────────────────────────────────────────────
   QUICK EDITS
   • Name / banner ........ assets/banner.jpg + the greeting below
-  • Bio card ............. assets/bio.svg (text and animated emoji inside)
+  • Bio card ............. assets/bio.svg (text + 2 animated stickers inside)
   • Typing roles ......... the `lines=` parameter in the typing image URL
   • Projects ............. replace the vault once real repositories exist
   • Social links ......... uncomment only accounts that genuinely exist

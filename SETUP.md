@@ -36,7 +36,7 @@ SETUP.md                           this guide
 .gitignore                         keeps local cache files out of the repo
 assets/
   banner.jpg                       custom graffiti hero
-  bio.svg                          custom bio card (text + animated emoji)
+  bio.svg                          custom bio card (text + 2 animated stickers)
   divider.svg                      section divider
   github-signal.svg                generated stats dashboard (committed)
   project-vault.svg                featured-projects empty state
@@ -246,11 +246,16 @@ it, replace that file with a new image of the same name, or point the banner
 
 ### Bio card
 
-`assets/bio.svg` is a self-contained card (1120 × 863) with the pixel emoji on
-the left and the bio text on the right. The text lives in the `<text>` and
-`<tspan>` elements inside the SVG; the emoji is embedded as eight PNG frames
-cycled with SVG animation. Edit the text there (or replace the file with a new
-card) and keep the `alt` text in `README.md` in sync.
+`assets/bio.svg` is a self-contained 1120 × 754 card themed like the reference
+profile section: flat GitHub-dark background (`#0D1117`, so it blends into
+GitHub's dark theme), centered heading, bio text on the right and two animated
+stickers on the left. The Hollow Knight GIF is embedded as 25 PNG frames
+(40 ms each, 1 s loop) at the top-left; the pixel emoji GIF is embedded as
+8 outlined PNG frames (140 ms each, 1.12 s loop) at the bottom-left. Both play
+with SVG (SMIL) animation and fall back to frame 0 when animation is not
+supported. The text lives in the `<text>` and `<tspan>` elements inside the
+SVG. Edit the text there (or replace the file with a new card) and keep the
+`alt` text in `README.md` in sync.
 
 ### Technology stack (optional)
 
